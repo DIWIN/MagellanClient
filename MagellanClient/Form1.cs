@@ -458,6 +458,13 @@ namespace MagellanClient
         {
             bool bOk = _iWorkspace.AutomatedDataHandling();
             richTextBox_Output.AppendText("iWorkspace: Automated Data Handling = " + bOk + "\n");
+            if (!bOk)
+            {
+                string sErr = _iWorkspace.GetLastError(0);
+                richTextBox_Output.AppendText("iWorkspace: Automated Data Handling Error = " + sErr + "\n");
+                string sErrProto = _iWorkspace.ErrorProtocol;
+                richTextBox_Output.AppendText("iWorkspace: Automated Data Handling Error = " + sErrProto + "\n");
+            }
 
             string sMp = _iWorkspace.GetMeasurementParameters(0);
             string coll = _iWorkspace.CollectionNames;
