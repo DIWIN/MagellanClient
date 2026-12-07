@@ -618,9 +618,7 @@
             this.comboBox_DeviceName.Items.AddRange(new object[] {
             "Sunrise",
             "Infinite Series",
-            "Infinite Series:BIO:BIO_SIM_10000",
-            "Infinite Series:AMR:AMR_SIM_10000",
-            "ConnectDotNet:NAME=SPARK10M:Instrument1"});
+            "Infinite Series:BIO:BIO_SIM_10000"});
             this.comboBox_DeviceName.Location = new System.Drawing.Point(188, 77);
             this.comboBox_DeviceName.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.comboBox_DeviceName.Name = "comboBox_DeviceName";

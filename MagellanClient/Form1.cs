@@ -17,7 +17,9 @@ namespace MagellanClient
         //RdrOleDll4.IOleInstrument _iInstrument;
         dynamic _iInstrument;
         Magellan2.IOleWorkspace _iWorkspace;
-        string _DeviceName = "Sunrise"; //"Infinite Series" // "ConnectDotNet:NAME=SPARK10M_(LUM_ENH):Instrument1";
+        string _DeviceName = "Sunrise";
+        // Use "Infinite Series" for infinite readers (connects to the last connected instrument)
+        // Use "Infinite Series:BIO:BIO_SIM_10000" to use specifically a 200Pro (BIO) with serial number BIO_SIM_10000
         string _Language = "";
         bool _StopFlag = false;
 
